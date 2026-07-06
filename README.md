@@ -1,16 +1,37 @@
-## Hi there 👋
+Hi, I'm Akshata Jadhav 
+Java Backend Developer
+B.Sc. Computer Science Graduate (SPPU - 2025)
+Pune, Maharashtra
 
-<!--
-**akshataj0756/akshataj0756** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Technical Skills
 
-Here are some ideas to get you started:
+- Core Java
+- Advanced Java
+- Spring Boot
+- REST APIs
+- SQL
+- MySQL
+- JDBC
+- Maven
+- Git
+- Postman
+- Azure DevOps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### Insurance Management System
+- Spring Boot
+- REST APIs
+- MySQL
+- Agile Scrum
+
+### SmartShop Ecommerce Application
+- Core Java
+- JDBC
+- MySQL
+
+## Contact
+
+Email: jadhavakshata772@gmail.com
+
+LinkedIn: www.linkedin.com/in/akshata-jadhav-a3578231a
